@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1200" viewBox="0 0 1800 1200">
+  <rect width="1800" height="1200" fill="#f7faf9"/>
+  <text x="900" y="55" text-anchor="middle" font-family="Segoe UI, Arial" font-size="32" font-weight="700" fill="#1f2937">CallWave Entity-Relationship Diagram</text>
+
+  <style>
+    .entity rect.header { fill:#1e9e64; }
+    .entity rect.body { fill:#ffffff; stroke:#1e9e64; stroke-width:2; }
+    .entity text.title { fill:#ffffff; font-size:20px; font-weight:700; }
+    .entity text { font-family:"Segoe UI, Arial"; font-size:15px; fill:#1f2937; }
+    .entity text.pk { font-weight:700; fill:#16784a; }
+    .entity text.fk { font-weight:700; fill:#2563eb; }
+    .line { stroke:#64748b; stroke-width:2.5; fill:none; }
+    .cardinality { font-family:"Segoe UI, Arial"; font-size:16px; font-weight:700; fill:#334155; }
+  </style>
+
+  <g class="entity">
+    <rect x="720" y="105" width="360" height="285" rx="10" class="body"/>
+    <rect x="720" y="105" width="360" height="48" rx="10" class="header"/><rect x="720" y="143" width="360" height="10" fill="#1e9e64"/>
+    <text x="900" y="137" text-anchor="middle" class="title">USERS</text>
+    <text x="745" y="178" class="pk">PK id : UUID</text>
+    <text x="745" y="204">username : VARCHAR(50) UNIQUE</text>
+    <text x="745" y="230">matricule : VARCHAR(50) UNIQUE</text>
+    <text x="745" y="256">password_hash : VARCHAR(255)</text>
+    <text x="745" y="282">password_salt : VARCHAR(255)</text>
+    <text x="745" y="308">auth_provider : ENUM</text>
+    <text x="745" y="334">role : ENUM</text>
+    <text x="745" y="360">status : ENUM</text>
+    <text x="745" y="382">created_at / updated_at / last_login_at</text>
+  </g>
+
+  <g class="entity">
+    <rect x="105" y="125" width="390" height="245" rx="10" class="body"/>
+    <rect x="105" y="125" width="390" height="48" rx="10" class="header"/><rect x="105" y="163" width="390" height="10" fill="#1e9e64"/>
+    <text x="300" y="157" text-anchor="middle" class="title">USER_PROFILES</text>
+    <text x="130" y="198" class="pk">PK / FK user_id : UUID</text>
+    <text x="130" y="224">first_name : VARCHAR(100)</text>
+    <text x="130" y="250">last_name : VARCHAR(100)</text>
+    <text x="130" y="276">display_name : VARCHAR(150)</text>
+    <text x="130" y="302">department / ministry / division</text>
+    <text x="130" y="328">position_title / office_location</text>
+    <text x="130" y="354">avatar_url / is_searchable</text>
+  </g>
+
+  <g class="entity">
+    <rect x="1305" y="125" width="390" height="245" rx="10" class="body"/>
+    <rect x="1305" y="125" width="390" height="48" rx="10" class="header"/><rect x="1305" y="163" width="390" height="10" fill="#1e9e64"/>
+    <text x="1500" y="157" text-anchor="middle" class="title">USER_PRESENCES</text>
+    <text x="1330" y="198" class="pk">PK / FK user_id : UUID</text>
+    <text x="1330" y="224">current_status : ENUM</text>
+    <text x="1330" y="250">custom_status_message : VARCHAR(255)</text>
+    <text x="1330" y="276">last_seen_at : TIMESTAMPTZ</text>
+    <text x="1330" y="302">socket_id : VARCHAR(255)</text>
+    <text x="1330" y="328">updated_at : TIMESTAMPTZ</text>
+  </g>
+
+  <g class="entity">
+    <rect x="105" y="500" width="390" height="255" rx="10" class="body"/>
+    <rect x="105" y="500" width="390" height="48" rx="10" class="header"/><rect x="105" y="538" width="390" height="10" fill="#1e9e64"/>
+    <text x="300" y="532" text-anchor="middle" class="title">USER_SETTINGS</text>
+    <text x="130" y="573" class="pk">PK / FK user_id : UUID</text>
+    <text x="130" y="599">theme : VARCHAR(20)</text>
+    <text x="130" y="625">language : VARCHAR(10)</text>
+    <text x="130" y="651">enable_ringtone / enable_notifications</text>
+    <text x="130" y="677">mute_missed_alerts / auto_mute_mic</text>
+    <text x="130" y="703">auto_turn_off_cam / low_data_mode</text>
+    <text x="130" y="729">updated_at : TIMESTAMPTZ</text>
+  </g>
+
+  <g class="entity">
+    <rect x="1305" y="500" width="390" height="255" rx="10" class="body"/>
+    <rect x="1305" y="500" width="390" height="48" rx="10" class="header"/><rect x="1305" y="538" width="390" height="10" fill="#1e9e64"/>
+    <text x="1500" y="532" text-anchor="middle" class="title">USER_SESSIONS</text>
+    <text x="1330" y="573" class="pk">PK id : UUID</text>
+    <text x="1330" y="599" class="fk">FK user_id : UUID</text>
+    <text x="1330" y="625">refresh_token_hash : VARCHAR(255)</text>
+    <text x="1330" y="651">client_info / ip_address</text>
+    <text x="1330" y="677">is_revoked : BOOLEAN</text>
+    <text x="1330" y="703">created_at / expires_at</text>
+    <text x="1330" y="729">last_activity_at : TIMESTAMPTZ</text>
+  </g>
+
+  <g class="entity">
+    <rect x="720" y="490" width="360" height="240" rx="10" class="body"/>
+    <rect x="720" y="490" width="360" height="48" rx="10" class="header"/><rect x="720" y="528" width="360" height="10" fill="#1e9e64"/>
+    <text x="900" y="522" text-anchor="middle" class="title">USER_CONTACTS</text>
+    <text x="745" y="563" class="pk">PK id : UUID</text>
+    <text x="745" y="589" class="fk">FK owner_user_id : UUID</text>
+    <text x="745" y="615" class="fk">FK contact_user_id : UUID</text>
+    <text x="745" y="641">custom_alias : VARCHAR(150)</text>
+    <text x="745" y="667">is_favorite / is_blocked : BOOLEAN</text>
+    <text x="745" y="693">created_at : TIMESTAMPTZ</text>
+    <text x="745" y="715" style="fill:#64748b">Unique(owner_user_id, contact_user_id)</text>
+  </g>
+
+  <g class="entity">
+    <rect x="260" y="865" width="420" height="250" rx="10" class="body"/>
+    <rect x="260" y="865" width="420" height="48" rx="10" class="header"/><rect x="260" y="903" width="420" height="10" fill="#1e9e64"/>
+    <text x="470" y="897" text-anchor="middle" class="title">CALL_LOGS</text>
+    <text x="285" y="938" class="pk">PK id : UUID</text>
+    <text x="285" y="964">group_title : VARCHAR(150)</text>
+    <text x="285" y="990">call_type : ENUM</text>
+    <text x="285" y="1016" class="fk">FK caller_id : UUID (nullable)</text>
+    <text x="285" y="1042">room_id : VARCHAR(255)</text>
+    <text x="285" y="1068">started_at / ended_at / duration_seconds</text>
+    <text x="285" y="1094">call_status : ENUM</text>
+  </g>
+
+  <g class="entity">
+    <rect x="1120" y="865" width="420" height="250" rx="10" class="body"/>
+    <rect x="1120" y="865" width="420" height="48" rx="10" class="header"/><rect x="1120" y="903" width="420" height="10" fill="#1e9e64"/>
+    <text x="1330" y="897" text-anchor="middle" class="title">CALL_PARTICIPANTS</text>
+    <text x="1145" y="938" class="pk">PK id : UUID</text>
+    <text x="1145" y="964" class="fk">FK call_id : UUID</text>
+    <text x="1145" y="990" class="fk">FK user_id : UUID</text>
+    <text x="1145" y="1016">joined_at / left_at : TIMESTAMPTZ</text>
+    <text x="1145" y="1042">participant_status : ENUM</text>
+    <text x="1145" y="1068">is_read : BOOLEAN</text>
+    <text x="1145" y="1094" style="fill:#64748b">Unique(call_id, user_id)</text>
+  </g>
+
+  <!-- Relationships -->
+  <path d="M720 210 L495 210" class="line"/><text x="505" y="198" class="cardinality">1</text><text x="645" y="198" class="cardinality">1</text>
+  <path d="M1080 210 L1305 210" class="line"/><text x="1090" y="198" class="cardinality">1</text><text x="1235" y="198" class="cardinality">1</text>
+
+  <path d="M720 300 L495 625" class="line"/><text x="650" y="360" class="cardinality">1</text><text x="515" y="610" class="cardinality">1</text>
+  <path d="M1080 300 L1305 625" class="line"/><text x="1090" y="360" class="cardinality">1</text><text x="1235" y="610" class="cardinality">M</text>
+
+  <path d="M900 390 L900 490" class="line"/><text x="910" y="430" class="cardinality">1</text><text x="910" y="475" class="cardinality">M</text>
+  <path d="M1080 610 L1305 610" class="line"/><text x="1090" y="600" class="cardinality">M</text><text x="1235" y="600" class="cardinality">1</text>
+
+  <path d="M720 610 L495 610" class="line"/><text x="640" y="600" class="cardinality">M</text><text x="515" y="600" class="cardinality">1</text>
+
+  <path d="M720 390 L470 865" class="line"/><text x="615" y="610" class="cardinality">1</text><text x="480" y="835" class="cardinality">M</text>
+
+  <path d="M680 990 L1120 990" class="line"/><text x="705" y="980" class="cardinality">1</text><text x="1090" y="980" class="cardinality">M</text>
+  <path d="M1080 390 L1120 865" class="line"/><text x="1090" y="430" class="cardinality">1</text><text x="1125" y="835" class="cardinality">M</text>
+
+  <text x="900" y="1160" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15" fill="#64748b">PK = Primary Key  •  FK = Foreign Key  •  M = Many  •  1 = One</text>
+</svg>

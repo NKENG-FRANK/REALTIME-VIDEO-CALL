@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1050" viewBox="0 0 1600 1050">
+  <rect width="1600" height="1050" fill="#f7faf9"/>
+  <text x="800" y="48" text-anchor="middle" font-family="Segoe UI, Arial" font-size="30" font-weight="700" fill="#1f2937">CallWave Real-Time Communication Platform - Use Case Diagram</text>
+
+  <rect x="270" y="78" width="1060" height="900" rx="18" fill="#ffffff" stroke="#1e9e64" stroke-width="3"/>
+  <text x="800" y="112" text-anchor="middle" font-family="Segoe UI, Arial" font-size="22" font-weight="700" fill="#16784a">CallWave System</text>
+
+  <g font-family="Segoe UI, Arial" font-size="16" fill="#1f2937" text-anchor="middle">
+    <ellipse cx="420" cy="170" rx="118" ry="34" fill="#eef8f3" stroke="#1e9e64" stroke-width="2"/><text x="420" y="176">Register Account</text>
+    <ellipse cx="680" cy="170" rx="118" ry="34" fill="#eef8f3" stroke="#1e9e64" stroke-width="2"/><text x="680" y="176">Login</text>
+    <ellipse cx="940" cy="170" rx="118" ry="34" fill="#eef8f3" stroke="#1e9e64" stroke-width="2"/><text x="940" y="176">Refresh Session</text>
+    <ellipse cx="1190" cy="170" rx="118" ry="34" fill="#eef8f3" stroke="#1e9e64" stroke-width="2"/><text x="1190" y="176">Logout</text>
+
+    <ellipse cx="420" cy="280" rx="118" ry="34" fill="#eef8f3" stroke="#1e9e64" stroke-width="2"/><text x="420" y="286">Update Profile</text>
+    <ellipse cx="680" cy="280" rx="118" ry="34" fill="#eef8f3" stroke="#1e9e64" stroke-width="2"/><text x="680" y="286">Search Directory</text>
+    <ellipse cx="940" cy="280" rx="118" ry="34" fill="#eef8f3" stroke="#1e9e64" stroke-width="2"/><text x="940" y="286">Save / Remove Contact</text>
+    <ellipse cx="1190" cy="280" rx="118" ry="34" fill="#eef8f3" stroke="#1e9e64" stroke-width="2"/><text x="1190" y="286">View Presence</text>
+
+    <ellipse cx="420" cy="390" rx="118" ry="34" fill="#eef8f3" stroke="#1e9e64" stroke-width="2"/><text x="420" y="396">Create Call Room</text>
+    <ellipse cx="680" cy="390" rx="118" ry="34" fill="#eef8f3" stroke="#1e9e64" stroke-width="2"/><text x="680" y="396">Initiate Call</text>
+    <ellipse cx="940" cy="390" rx="118" ry="34" fill="#eef8f3" stroke="#1e9e64" stroke-width="2"/><text x="940" y="396">Receive Invitation</text>
+    <ellipse cx="1190" cy="390" rx="118" ry="34" fill="#eef8f3" stroke="#1e9e64" stroke-width="2"/><text x="1190" y="396">Accept / Decline Call</text>
+
+    <ellipse cx="420" cy="500" rx="118" ry="34" fill="#eef8f3" stroke="#1e9e64" stroke-width="2"/><text x="420" y="506">Join Call Room</text>
+    <ellipse cx="680" cy="500" rx="118" ry="34" fill="#eef8f3" stroke="#1e9e64" stroke-width="2"/><text x="680" y="506">Access Camera</text>
+    <ellipse cx="940" cy="500" rx="118" ry="34" fill="#eef8f3" stroke="#1e9e64" stroke-width="2"/><text x="940" y="506">Access Microphone</text>
+    <ellipse cx="1190" cy="500" rx="118" ry="34" fill="#eef8f3" stroke="#1e9e64" stroke-width="2"/><text x="1190" y="506">Exchange WebRTC Media</text>
+
+    <ellipse cx="420" cy="610" rx="118" ry="34" fill="#eef8f3" stroke="#1e9e64" stroke-width="2"/><text x="420" y="616">Mute / Unmute</text>
+    <ellipse cx="680" cy="610" rx="118" ry="34" fill="#eef8f3" stroke="#1e9e64" stroke-width="2"/><text x="680" y="616">Enable / Disable Camera</text>
+    <ellipse cx="940" cy="610" rx="118" ry="34" fill="#eef8f3" stroke="#1e9e64" stroke-width="2"/><text x="940" y="616">Reconnect to Call</text>
+    <ellipse cx="1190" cy="610" rx="118" ry="34" fill="#eef8f3" stroke="#1e9e64" stroke-width="2"/><text x="1190" y="616">View Call History</text>
+
+    <ellipse cx="420" cy="720" rx="118" ry="34" fill="#eef8f3" stroke="#1e9e64" stroke-width="2"/><text x="420" y="726">End Call</text>
+    <ellipse cx="680" cy="720" rx="118" ry="34" fill="#eef8f3" stroke="#1e9e64" stroke-width="2"/><text x="680" y="726">Authenticate Socket</text>
+    <ellipse cx="940" cy="720" rx="118" ry="34" fill="#eef8f3" stroke="#1e9e64" stroke-width="2"/><text x="940" y="726">Retrieve TURN Credentials</text>
+
+    <ellipse cx="420" cy="830" rx="118" ry="34" fill="#eef8f3" stroke="#1e9e64" stroke-width="2"/><text x="420" y="836">Manage User Accounts</text>
+    <ellipse cx="680" cy="830" rx="118" ry="34" fill="#eef8f3" stroke="#1e9e64" stroke-width="2"/><text x="680" y="836">Monitor Services</text>
+    <ellipse cx="940" cy="830" rx="118" ry="34" fill="#eef8f3" stroke="#1e9e64" stroke-width="2"/><text x="940" y="836">Manage Docker Services</text>
+  </g>
+
+  <g font-family="Segoe UI, Arial" fill="#111827">
+    <g transform="translate(85,330)"><circle cx="50" cy="30" r="24" fill="#dff3e8" stroke="#1e9e64" stroke-width="2"/><line x1="50" y1="54" x2="50" y2="135" stroke="#1e9e64" stroke-width="3"/><line x1="50" y1="78" x2="0" y2="115" stroke="#1e9e64" stroke-width="3"/><line x1="50" y1="78" x2="100" y2="115" stroke="#1e9e64" stroke-width="3"/><line x1="50" y1="135" x2="15" y2="190" stroke="#1e9e64" stroke-width="3"/><line x1="50" y1="135" x2="85" y2="190" stroke="#1e9e64" stroke-width="3"/><text x="50" y="220" text-anchor="middle" font-size="17" font-weight="700">Guest</text></g>
+
+    <g transform="translate(85,560)"><circle cx="50" cy="30" r="24" fill="#dff3e8" stroke="#1e9e64" stroke-width="2"/><line x1="50" y1="54" x2="50" y2="135" stroke="#1e9e64" stroke-width="3"/><line x1="50" y1="78" x2="0" y2="115" stroke="#1e9e64" stroke-width="3"/><line x1="50" y1="78" x2="100" y2="115" stroke="#1e9e64" stroke-width="3"/><line x1="50" y1="135" x2="15" y2="190" stroke="#1e9e64" stroke-width="3"/><line x1="50" y1="135" x2="85" y2="190" stroke="#1e9e64" stroke-width="3"/><text x="50" y="220" text-anchor="middle" font-size="17" font-weight="700">Registered User</text></g>
+
+    <g transform="translate(1410,330)"><circle cx="50" cy="30" r="24" fill="#dff3e8" stroke="#1e9e64" stroke-width="2"/><line x1="50" y1="54" x2="50" y2="135" stroke="#1e9e64" stroke-width="3"/><line x1="50" y1="78" x2="0" y2="115" stroke="#1e9e64" stroke-width="3"/><line x1="50" y1="78" x2="100" y2="115" stroke="#1e9e64" stroke-width="3"/><line x1="50" y1="135" x2="15" y2="190" stroke="#1e9e64" stroke-width="3"/><line x1="50" y1="135" x2="85" y2="190" stroke="#1e9e64" stroke-width="3"/><text x="50" y="220" text-anchor="middle" font-size="17" font-weight="700">Callee</text></g>
+
+    <g transform="translate(1410,700)"><circle cx="50" cy="30" r="24" fill="#dff3e8" stroke="#1e9e64" stroke-width="2"/><line x1="50" y1="54" x2="50" y2="135" stroke="#1e9e64" stroke-width="3"/><line x1="50" y1="78" x2="0" y2="115" stroke="#1e9e64" stroke-width="3"/><line x1="50" y1="78" x2="100" y2="115" stroke="#1e9e64" stroke-width="3"/><line x1="50" y1="135" x2="15" y2="190" stroke="#1e9e64" stroke-width="3"/><line x1="50" y1="135" x2="85" y2="190" stroke="#1e9e64" stroke-width="3"/><text x="50" y="220" text-anchor="middle" font-size="17" font-weight="700">Administrator</text></g>
+  </g>
+
+  <g stroke="#64748b" stroke-width="1.5" fill="none">
+    <line x1="185" y1="430" x2="305" y2="170"/><line x1="185" y1="430" x2="560" y2="170"/><line x1="185" y1="660" x2="560" y2="280"/><line x1="185" y1="660" x2="820" y2="280"/><line x1="185" y1="660" x2="560" y2="390"/><line x1="185" y1="660" x2="305" y2="500"/><line x1="185" y1="660" x2="560" y2="500"/><line x1="185" y1="660" x2="820" y2="500"/><line x1="185" y1="660" x2="1070" y2="610"/><line x1="185" y1="660" x2="305" y2="720"/><line x1="1460" y1="430" x2="940" y2="390"/><line x1="1460" y1="430" x2="1190" y2="390"/><line x1="1460" y1="430" x2="420" y2="500"/><line x1="1460" y1="800" x2="420" y2="830"/><line x1="1460" y1="800" x2="680" y2="830"/><line x1="1460" y1="800" x2="940" y2="830"/>
+  </g>
+
+  <g font-family="Segoe UI, Arial" font-size="15">
+    <rect x="60" y="930" width="1480" height="72" rx="10" fill="#eff6ff" stroke="#93b4d8"/>
+    <text x="80" y="958" font-weight="700" fill="#1f2937">External actors / services</text>
+    <text x="80" y="982" fill="#475569">Database • Redis presence • RabbitMQ • Socket.IO • Mediasoup • STUN/TURN Server • Browser Push / Call Notification</text>
+  </g>
+</svg>
